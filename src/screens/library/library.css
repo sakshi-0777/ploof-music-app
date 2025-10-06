@@ -1,0 +1,66 @@
+.library-container {
+  color: white;
+  padding: 2rem;
+}
+
+.grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.song-card {
+  background: #1e2a38;
+  padding: 10px;
+  border-radius: 12px;
+  width: 150px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.song-card:hover {
+  transform: scale(1.05);
+  background: #243447;
+}
+
+.song-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.song-card p {
+  margin: 10px 0 4px 0;
+  font-weight: bold;
+}
+
+.song-card small {
+  color: #bbb;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 240px;
+  right: 0;
+  background: #101620;
+  padding: 15px;
+  border-top: 1px solid #333;
+  text-align: center;
+}
+.song-card {
+  position: relative;
+}
+
+.favorite-icon {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  font-size: 20px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.favorite-icon.favorited {
+  color: red;
+}

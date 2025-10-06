@@ -1,0 +1,7 @@
+.main-body{
+    background-color: rgb(93, 148, 170);
+    height: 90vh;
+    width: 100vw;
+    border-radius: 20px;
+    display: flex;
+}

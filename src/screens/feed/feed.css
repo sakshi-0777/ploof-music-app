@@ -1,0 +1,60 @@
+.feed-container {
+  color: white;
+  padding: 2rem;
+  
+  min-height: 100vh;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+
+.feed-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.feed-card {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 10px;
+  width: 170px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.feed-card:hover {
+  transform: scale(1.05);
+  background: #374151;
+}
+
+.feed-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.feed-info {
+  text-align: center;
+  margin-top: 8px;
+}
+
+.feed-title {
+  font-weight: bold;
+  margin: 5px 0;
+}
+
+.feed-info small {
+  color: #bbb;
+}
+
+.player {
+  position: fixed;
+  bottom: 0;
+  left: 240px;
+  right: 0;
+  background: #101620;
+  padding: 15px;
+  border-top: 1px solid #333;
+  text-align: center;
+}

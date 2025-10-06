@@ -1,0 +1,56 @@
+.player-page {
+  color: white;
+  padding: 2rem;
+  min-height: 100vh;
+}
+
+h2 {
+  margin-bottom: 1rem;
+}
+
+.playlist-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.track-card {
+  background: #1f2937;
+  border-radius: 12px;
+  padding: 10px;
+  width: 160px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.track-card:hover {
+  transform: scale(1.05);
+  background: #374151;
+}
+
+.track-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.track-title {
+  margin-top: 10px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+small {
+  color: #aaa;
+}
+
+.audio-player {
+  position: fixed;
+  bottom: 0;
+  left: 240px;
+  right: 0;
+  background: #111827;
+  padding: 15px;
+  text-align: center;
+  border-top: 1px solid #333;
+}
